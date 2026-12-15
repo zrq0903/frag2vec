@@ -1,4 +1,3 @@
-/output/
 *.pt
 *.out
 __pycache__/
