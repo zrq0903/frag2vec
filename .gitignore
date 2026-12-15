@@ -1,0 +1,9 @@
+/output/
+*.pt
+*.out
+__pycache__/
+*.pyc
+.env
+.env.*
+
+*.sh
